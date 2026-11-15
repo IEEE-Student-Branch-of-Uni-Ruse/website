@@ -72,3 +72,16 @@ The website currently has English content only. `src/utils/language.ts` provides
 ## Image handling
 
 Permanent site images live in `src/assets/images` and Astro generates AVIF and WebP variants during `pnpm build`. Existing public copies retain stable image URLs for gallery links and social sharing. New files uploaded through the CMS currently live in `public/uploads` and are served without conversion; their future workflow can be improved separately. Social cards are JPEG for broad compatibility.
+
+
+## Link validation
+
+`astro-broken-links` runs at the end of every Astro build. Missing local pages, fragments and assets fail the build; fix the source reference before deploying. Reports are written to `.link-audit/report.json` and are not committed.
+
+```sh
+pnpm build
+# Optional live HTTP audit (slower; successful responses are cached locally):
+CHECK_EXTERNAL_LINKS=1 pnpm build
+```
+
+External endpoints requiring authentication or blocking automated requests (HTTP 401, 403, 418, 429 or 999) are reported as warnings. Other HTTP failures remain errors. No baseline or blanket URL exclusions suppress local broken links.

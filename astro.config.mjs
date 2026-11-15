@@ -1,3 +1,4 @@
+import brokenLinks from 'astro-broken-links';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -65,6 +66,17 @@ export default defineConfig({
         config: { forward: ['dataLayer.push'] },
       })
     ),
+    brokenLinks({
+      report: '.link-audit/report.json',
+      rules: {
+        'http-error': finding =>
+          [401, 403, 418, 429, 999].includes(finding.status ?? 0) ? 'warning' : 'error',
+      },
+      external: process.env.CHECK_EXTERNAL_LINKS === '1' ? {
+        perHostConcurrency: 2,
+        cache: { file: '.link-audit/external.json' },
+      } : false,
+    }),
 
   ],
 

@@ -23,3 +23,5 @@ package-lock.json
 
 
 .astro
+# Link checker reports and HTTP cache
+.link-audit/
