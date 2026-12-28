@@ -38,7 +38,6 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/js-yaml": "^4.0.9",
     "@types/lodash.merge": "^4.6.9",
-    "@typescript-eslint/parser": "^8.79.0",
     "astro-broken-links": "^0.1.2",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",

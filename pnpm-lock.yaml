@@ -226,9 +226,6 @@ importers:
       '@types/lodash.merge':
         specifier: ^4.6.9
         version: 4.6.9
-      '@typescript-eslint/parser':
-        specifier: ^8.79.0
-        version: 8.79.0(eslint@10.17.0(jiti@2.7.0))(typescript@7.1.2)
       astro-broken-links:
         specifier: ^0.1.2
         version: 0.1.2(astro@7.5.4(@astrojs/markdown-remark@7.4.0)(@types/node@26.6.12)(@typescript-eslint/types@8.76.0)(jiti@2.7.0)(yaml@2.9.1))
