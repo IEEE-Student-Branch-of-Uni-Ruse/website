@@ -20,8 +20,8 @@
   "dependencies": {
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
-    "@fontsource-variable/inter": "^5.3.2",
-    "astro": "^7.5.2",
+    "@fontsource-variable/inter": "^6.0.1",
+    "astro": "^7.5.4",
     "astro-icon": "^1.2.0",
     "astro-seo": "^1.2.0",
     "limax": "^4.2.3",
@@ -30,20 +30,20 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/markdown-remark": "^7.4.0",
-    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/mdx": "^8.2.1",
     "@astrojs/partytown": "^2.1.9",
     "@eslint/js": "^10.0.1",
-    "@iconify-json/tabler": "^1.2.53",
+    "@iconify-json/tabler": "^1.2.55",
     "@tailwindcss/typography": "^0.5.20",
     "@tailwindcss/vite": "^4.3.5",
     "@types/js-yaml": "^4.0.9",
     "@types/lodash.merge": "^4.6.9",
-    "@typescript-eslint/parser": "^8.76.0",
+    "@typescript-eslint/parser": "^8.79.0",
     "astro-broken-links": "^0.1.2",
     "eslint": "^10.17.0",
     "eslint-plugin-astro": "^3.2.3",
-    "globals": "^17.15.0",
-    "js-yaml": "^5.6.1",
+    "globals": "^17.15.1",
+    "js-yaml": "^5.6.2",
     "mdast-util-to-string": "^4.0.0",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
@@ -51,8 +51,8 @@
     "sharp": "^0.35.6",
     "tailwind-merge": "^3.7.3",
     "tailwindcss": "^4.3.5",
-    "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript": "^7.1.2",
+    "typescript-eslint": "^8.79.0"
   },
   "engines": {
     "node": ">=24.16.0 <25 || >=26.3.0"
